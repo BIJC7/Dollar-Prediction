@@ -1,7 +1,7 @@
 # Informe Cuantitativo de Posicionamiento USD/CLP (v5.0)
 
-**Fecha de Ejecución:** `2026-12-02 04:21:41 CLT`  
-**Fecha de Datos:** `2026-12-01`
+**Fecha de Ejecución:** `2026-12-02 08:32:13 CLT`  
+**Fecha de Datos:** `2026-12-02`
 
 ---
 
@@ -10,12 +10,12 @@
 | Métrica | Valor |
 | :--- | :--- |
 | **Señal de Trading** | **`SELL_USD`** |
-| **Probabilidad Estimada Alza USD** | **`35.9%`** |
+| **Probabilidad Estimada Alza USD** | **`42.8%`** |
 | **Régimen de Mercado (HMM)** | `SYSTEMIC_STRESS` |
-| **Precio Actual USD/CLP** | **$1,034.80 CLP** |
-| **Stop-Loss Dinámico (2.0x ATR)** | **$1,068.53 CLP** |
-| **Take-Profit Sugerido (3.5x ATR)** | **$975.77 CLP** |
-| **Nivel de VIX** | `19.3` |
+| **Precio Actual USD/CLP** | **$1,024.61 CLP** |
+| **Stop-Loss Dinámico (2.0x ATR)** | **$1,058.56 CLP** |
+| **Take-Profit Sugerido (3.5x ATR)** | **$965.20 CLP** |
+| **Nivel de VIX** | `19.7` |
 
 ---
 
@@ -38,16 +38,16 @@
 ## 🔍 Factores de Mayor Impacto (Explicabilidad SHAP)
 
 ```
-return_21d                          : +0.729657
-terms_of_trade_proxy                : +0.364252
-return_10d                          : +0.333691
-vol_ratio_21_63                     : +0.244533
-realized_vol_63                     : +0.239619
-copper                              : +0.211716
-us_10y2y                            : +0.208080
-vix                                 : +0.184659
-brl_return_5d                       : +0.162403
-tot_return_21d                      : +0.162185
+return_21d                          : +0.719802
+terms_of_trade_proxy                : +0.366520
+return_10d                          : +0.353940
+vol_ratio_21_63                     : +0.294275
+realized_vol_63                     : +0.234783
+tot_return_21d                      : +0.221075
+us_10y2y                            : +0.220446
+copper                              : +0.216486
+vix                                 : +0.183577
+cny_usdclp_corr_21d                 : +0.167146
 ```
 
 ---
