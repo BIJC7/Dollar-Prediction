@@ -1,11 +1,11 @@
 {
-  "timestamp": "2026-12-04T18:19:31.607047-03:00",
+  "timestamp": "2026-12-04T20:59:39.408195-03:00",
   "signal_date": "2026-12-04",
   "current_price": 1032.0999755859375,
   "signal": "SELL_USD",
-  "probability_usd_up": 0.37917141945121907,
+  "probability_usd_up": 0.37771893514215255,
   "market_regime": "SYSTEMIC_STRESS",
-  "vix": 21.739999771118164,
+  "vix": 21.670000076293945,
   "stop_loss": 1066.306919642857,
   "take_profit": 972.2378234863281,
   "validation": {
@@ -27,8 +27,8 @@
   },
   "top_shap_factors": {
     "return_21d": 0.770002007484436,
-    "terms_of_trade_proxy": 0.3916926085948944,
-    "vol_ratio_21_63": 0.31417346000671387,
+    "terms_of_trade_proxy": 0.3843723237514496,
+    "vol_ratio_21_63": 0.3039107024669647,
     "return_10d": 0.2969817519187927,
     "tot_return_21d": 0.25592321157455444,
     "realized_vol_63": 0.24947215616703033,
