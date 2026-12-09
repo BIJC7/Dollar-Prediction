@@ -1,6 +1,6 @@
 # Informe Cuantitativo de Posicionamiento USD/CLP (v5.0)
 
-**Fecha de Ejecución:** `2026-12-08 23:49:28 CLT`  
+**Fecha de Ejecución:** `2026-12-09 01:59:34 CLT`  
 **Fecha de Datos:** `2026-12-09`
 
 ---
@@ -10,7 +10,7 @@
 | Métrica | Valor |
 | :--- | :--- |
 | **Señal de Trading** | **`SELL_USD`** |
-| **Probabilidad Estimada Alza USD** | **`38.2%`** |
+| **Probabilidad Estimada Alza USD** | **`37.2%`** |
 | **Régimen de Mercado (HMM)** | `SYSTEMIC_STRESS` |
 | **Precio Actual USD/CLP** | **$1,028.05 CLP** |
 | **Stop-Loss Dinámico (2.0x ATR)** | **$1,059.05 CLP** |
@@ -38,15 +38,15 @@
 ## 🔍 Factores de Mayor Impacto (Explicabilidad SHAP)
 
 ```
-return_21d                          : +0.895560
+return_21d                          : +0.880872
 terms_of_trade_proxy                : +0.390084
 vol_ratio_21_63                     : +0.237484
 us_10y2y                            : +0.233774
 return_10d                          : +0.229280
 realized_vol_63                     : +0.227440
-copper                              : +0.226368
-bb_lower                            : +0.198370
+copper                              : +0.225014
 vix                                 : +0.195696
+bb_lower                            : +0.194987
 tot_return_21d                      : +0.178117
 ```
 
