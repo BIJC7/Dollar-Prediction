@@ -1,6 +1,6 @@
 # Informe Cuantitativo de Posicionamiento USD/CLP (v5.0)
 
-**Fecha de Ejecución:** `2026-12-10 04:01:19 CLT`  
+**Fecha de Ejecución:** `2026-12-10 05:59:26 CLT`  
 **Fecha de Datos:** `2026-12-09`
 
 ---
