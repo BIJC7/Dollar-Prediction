@@ -1,9 +1,9 @@
 {
-  "timestamp": "2026-12-12T05:56:16.757987-03:00",
+  "timestamp": "2026-12-12T07:45:13.449749-03:00",
   "signal_date": "2026-12-11",
   "current_price": 1037.050048828125,
   "signal": "HOLD",
-  "probability_usd_up": 0.4779916960925071,
+  "probability_usd_up": 0.47799169609250713,
   "market_regime": "SYSTEMIC_STRESS",
   "vix": 23.25,
   "stop_loss": 1037.050048828125,
