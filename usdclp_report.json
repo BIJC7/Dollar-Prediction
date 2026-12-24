@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-24T16:22:28.865150-03:00",
+  "timestamp": "2026-12-24T19:05:18.502735-03:00",
   "signal_date": "2026-12-24",
-  "current_price": 1012.9600219726562,
+  "current_price": 1012.9299926757812,
   "signal": "BUY_USD",
-  "probability_usd_up": 0.7891429609080305,
+  "probability_usd_up": 0.7891935996617266,
   "market_regime": "SYSTEMIC_STRESS",
   "vix": 14.819999694824219,
-  "stop_loss": 978.7524937220982,
-  "take_profit": 1072.8231964111328,
+  "stop_loss": 978.7224644252232,
+  "take_profit": 1072.7931671142578,
   "validation": {
     "n_folds": 7,
     "mean_directional_accuracy": 0.4931972789115647,
