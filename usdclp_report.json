@@ -1,9 +1,9 @@
 {
-  "timestamp": "2026-12-25T16:10:43.015140-03:00",
+  "timestamp": "2026-12-25T19:01:30.234192-03:00",
   "signal_date": "2026-12-25",
   "current_price": 1012.9299926757812,
   "signal": "BUY_USD",
-  "probability_usd_up": 0.81838662312097,
+  "probability_usd_up": 0.8160722940673444,
   "market_regime": "SYSTEMIC_STRESS",
   "vix": 14.819999694824219,
   "stop_loss": 980.3167463030134,
@@ -26,7 +26,7 @@
     "total_trades": 30
   },
   "top_shap_factors": {
-    "return_21d": 0.7077214121818542,
+    "return_21d": 0.7027741074562073,
     "terms_of_trade_proxy": 0.3529371917247772,
     "vol_ratio_21_63": 0.32890164852142334,
     "tot_return_21d": 0.3043721914291382,
