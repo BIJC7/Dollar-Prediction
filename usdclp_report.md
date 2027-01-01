@@ -1,7 +1,7 @@
 # Informe Cuantitativo de Posicionamiento USD/CLP (v5.0)
 
-**Fecha de Ejecución:** `2026-12-31 22:34:34 CLT`  
-**Fecha de Datos:** `2026-12-31`
+**Fecha de Ejecución:** `2027-01-01 14:49:33 CLT`  
+**Fecha de Datos:** `2027-01-01`
 
 ---
 
@@ -9,12 +9,12 @@
 
 | Métrica | Valor |
 | :--- | :--- |
-| **Señal de Trading** | **`HOLD`** |
-| **Probabilidad Estimada Alza USD** | **`44.8%`** |
+| **Señal de Trading** | **`BUY_USD`** |
+| **Probabilidad Estimada Alza USD** | **`67.2%`** |
 | **Régimen de Mercado (HMM)** | `SYSTEMIC_STRESS` |
-| **Precio Actual USD/CLP** | **$1,022.33 CLP** |
-| **Stop-Loss Dinámico (2.0x ATR)** | **$1,022.33 CLP** |
-| **Take-Profit Sugerido (3.5x ATR)** | **$1,022.33 CLP** |
+| **Precio Actual USD/CLP** | **$1,022.55 CLP** |
+| **Stop-Loss Dinámico (2.0x ATR)** | **$992.29 CLP** |
+| **Take-Profit Sugerido (3.5x ATR)** | **$1,075.51 CLP** |
 | **Nivel de VIX** | `17.7` |
 
 ---
@@ -23,31 +23,31 @@
 
 | Métrica de Desempeño | Valor |
 | :--- | :--- |
-| **Precisión Direccional Promedio** | **`49.3%`** |
-| **Rango de DA (Mín / Máx)** | `[23.8%, 78.6%]` |
-| **Retorno Acumulado Simulado** | **`-6.85%`** |
-| **Retorno Anualizado (CAGR)** | **`-6.36%`** |
-| **Sharpe Ratio** | **`-0.511`** |
-| **Sortino Ratio** | **`-1.272`** |
-| **Profit Factor** | **`0.79`** |
-| **Win Rate en Operaciones** | **`40.0%`** (30 trades) |
-| **Máximo Drawdown** | **`-11.65%`** |
+| **Precisión Direccional Promedio** | **`44.9%`** |
+| **Rango de DA (Mín / Máx)** | `[7.1%, 71.4%]` |
+| **Retorno Acumulado Simulado** | **`+3.63%`** |
+| **Retorno Anualizado (CAGR)** | **`+3.44%`** |
+| **Sharpe Ratio** | **`0.341`** |
+| **Sortino Ratio** | **`0.751`** |
+| **Profit Factor** | **`1.18`** |
+| **Win Rate en Operaciones** | **`41.4%`** (29 trades) |
+| **Máximo Drawdown** | **`-9.07%`** |
 
 ---
 
 ## 🔍 Factores de Mayor Impacto (Explicabilidad SHAP)
 
 ```
-return_21d                          : +0.576663
-tot_return_21d                      : +0.503891
-terms_of_trade_proxy                : +0.432749
-return_10d                          : +0.364521
-realized_vol_63                     : +0.243298
-copper                              : +0.210030
-us_10y2y                            : +0.202672
-vix                                 : +0.152911
-bb_width                            : +0.146789
-hy_spread_z_63d                     : +0.121491
+bb_width                            : +0.358243
+cny_usdclp_corr_21d                 : +0.351523
+us_10y2y                            : +0.335829
+tot_return_21d                      : +0.271216
+copper_usdclp_corr_21d              : +0.265149
+return_3d                           : +0.257567
+oil                                 : +0.229969
+return_21d                          : +0.227092
+macd_line                           : +0.204892
+sp500                               : +0.187110
 ```
 
 ---

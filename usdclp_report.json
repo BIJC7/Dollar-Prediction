@@ -1,40 +1,40 @@
 {
-  "timestamp": "2026-12-31T22:34:34.530582-03:00",
-  "signal_date": "2026-12-31",
-  "current_price": 1022.3300170898438,
-  "signal": "HOLD",
-  "probability_usd_up": 0.4479274853702836,
+  "timestamp": "2027-01-01T14:49:33.577614-03:00",
+  "signal_date": "2027-01-01",
+  "current_price": 1022.5499877929688,
+  "signal": "BUY_USD",
+  "probability_usd_up": 0.6718858390138117,
   "market_regime": "SYSTEMIC_STRESS",
   "vix": 17.690000534057617,
-  "stop_loss": 1022.3300170898438,
-  "take_profit": 1022.3300170898438,
+  "stop_loss": 992.287859235491,
+  "take_profit": 1075.5087127685547,
   "validation": {
     "n_folds": 7,
-    "mean_directional_accuracy": 0.4931972789115647,
+    "mean_directional_accuracy": 0.4489795918367347,
     "median_da": 0.5,
-    "min_da": 0.23809523809523808,
-    "max_da": 0.7857142857142857
+    "min_da": 0.07142857142857142,
+    "max_da": 0.7142857142857143
   },
   "backtest": {
-    "cumulative_return_pct": -6.852216721158122,
-    "annualized_return_pct": -6.364776762945845,
-    "sharpe_ratio": -0.5109182776913241,
-    "sortino_ratio": -1.2721877095917782,
-    "profit_factor": 0.7925273781543611,
-    "win_rate_pct": 40.0,
-    "max_drawdown_pct": -11.652925330224079,
-    "total_trades": 30
+    "cumulative_return_pct": 3.634311291912029,
+    "annualized_return_pct": 3.439780067452314,
+    "sharpe_ratio": 0.3410131184562092,
+    "sortino_ratio": 0.7509607482392539,
+    "profit_factor": 1.1826894826002476,
+    "win_rate_pct": 41.37931034482759,
+    "max_drawdown_pct": -9.068287240270214,
+    "total_trades": 29
   },
   "top_shap_factors": {
-    "return_21d": 0.5766627788543701,
-    "tot_return_21d": 0.5038905143737793,
-    "terms_of_trade_proxy": 0.4327494502067566,
-    "return_10d": 0.36452117562294006,
-    "realized_vol_63": 0.2432975322008133,
-    "copper": 0.21003036201000214,
-    "us_10y2y": 0.20267215371131897,
-    "vix": 0.152910977602005,
-    "bb_width": 0.14678938686847687,
-    "hy_spread_z_63d": 0.12149140983819962
+    "bb_width": 0.3582426905632019,
+    "cny_usdclp_corr_21d": 0.35152286291122437,
+    "us_10y2y": 0.3358287513256073,
+    "tot_return_21d": 0.2712160646915436,
+    "copper_usdclp_corr_21d": 0.2651485204696655,
+    "return_3d": 0.2575669288635254,
+    "oil": 0.22996900975704193,
+    "return_21d": 0.2270924299955368,
+    "macd_line": 0.2048923373222351,
+    "sp500": 0.18711043894290924
   }
 }
