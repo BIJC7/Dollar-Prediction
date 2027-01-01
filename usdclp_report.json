@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-31T19:45:30.118795-03:00",
+  "timestamp": "2026-12-31T22:34:34.530582-03:00",
   "signal_date": "2026-12-31",
-  "current_price": 1022.5499877929688,
-  "signal": "SELL_USD",
-  "probability_usd_up": 0.4358846273297836,
+  "current_price": 1022.3300170898438,
+  "signal": "HOLD",
+  "probability_usd_up": 0.4479274853702836,
   "market_regime": "SYSTEMIC_STRESS",
   "vix": 17.690000534057617,
-  "stop_loss": 1055.103550502232,
-  "take_profit": 965.5812530517578,
+  "stop_loss": 1022.3300170898438,
+  "take_profit": 1022.3300170898438,
   "validation": {
     "n_folds": 7,
     "mean_directional_accuracy": 0.4931972789115647,
@@ -27,13 +27,13 @@
   },
   "top_shap_factors": {
     "return_21d": 0.5766627788543701,
-    "tot_return_21d": 0.4988422095775604,
+    "tot_return_21d": 0.5038905143737793,
     "terms_of_trade_proxy": 0.4327494502067566,
-    "return_10d": 0.40246346592903137,
-    "realized_vol_63": 0.2375946044921875,
-    "copper": 0.2114163637161255,
+    "return_10d": 0.36452117562294006,
+    "realized_vol_63": 0.2432975322008133,
+    "copper": 0.21003036201000214,
     "us_10y2y": 0.20267215371131897,
-    "vix": 0.15255452692508698,
+    "vix": 0.152910977602005,
     "bb_width": 0.14678938686847687,
     "hy_spread_z_63d": 0.12149140983819962
   }
